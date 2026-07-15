@@ -1,0 +1,16 @@
+# Core Data Science & ML
+pandas
+numpy
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+
+# Jupyter Notebook
+jupyter
+ipykernel
+
+# For the "Twist" (Web UI & Model Saving)
+streamlit
+joblib
